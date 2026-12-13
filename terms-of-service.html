@@ -1,36 +1,65 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Terms of Service — Raihana</title>
 <link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;family=Syne:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
-<script src="https://cdn.tailwindcss.com/3.4.17"></script>
-<script>tailwind.config={theme:{extend:{colors:{brand:{black:'#070809',lightBlue:'#cadbe8',border:'#1f2229'}},fontFamily:{display:['Syne','sans-serif']}}}}</script>
-<style>body{font-family:'Plus Jakarta Sans',sans-serif;background:#070809;color:#e5e7eb}.font-syne{font-family:'Syne',sans-serif}:root{color-scheme:dark}</style>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{color-scheme:dark;-webkit-text-size-adjust:100%}
+body{font-family:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;background:#070809;color:#e5e7eb;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:48rem;margin:0 auto;padding:0 1.5rem}
+header{border-bottom:1px solid rgba(31,34,41,.6)}
+.bar{height:5rem;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:.5rem;font-family:'Syne',system-ui,sans-serif;font-weight:700;font-size:1.5rem;letter-spacing:-.05em;color:#fff}
+.logo i{width:.375rem;height:.375rem;border-radius:50%;background:#cadbe8;display:block}
+.logo:hover{color:#cadbe8}
+.back{font-size:.75rem;text-transform:uppercase;letter-spacing:.05em;font-weight:600;color:#d1d5db;transition:color .3s}
+.back:hover{color:#fff}
+main{padding:4rem 0 6rem}
+.eyebrow{display:block;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.6875rem;text-transform:uppercase;letter-spacing:.1em;color:#cadbe8;font-weight:600;margin-bottom:.75rem}
+h1{font-family:'Syne',system-ui,sans-serif;font-weight:700;letter-spacing:-.025em;color:#fff;font-size:clamp(2.25rem,8vw,3.75rem);line-height:1.1;margin-bottom:1rem}
+.date{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.75rem;color:#6b7280;padding-bottom:1.5rem;border-bottom:1px solid rgba(31,34,41,.6)}
+section{padding-top:2.5rem}
+h2{font-family:'Syne',system-ui,sans-serif;font-weight:700;color:#fff;font-size:clamp(1.25rem,3.5vw,1.5rem);margin-bottom:1rem}
+p{font-size:.875rem;color:#9ca3af;font-weight:300;margin-bottom:.75rem}
+ul{padding-left:1.25rem;font-size:.875rem;color:#9ca3af;font-weight:300}
+li{margin-bottom:.5rem}
+p a,li a{color:#cadbe8;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
+p a:hover{color:#fff}
+footer{border-top:1px solid rgba(31,34,41,.6)}
+.foot{padding:2rem 0;display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;justify-content:space-between;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.6875rem;color:#6b7280}
+.foot nav{display:flex;gap:1.25rem}
+.foot a:hover{color:#d1d5db}
+@media(max-width:560px){main{padding:3rem 0 4rem}.foot{flex-direction:column;text-align:center}}
+</style>
 </head>
-<body class="bg-brand-black text-gray-200 antialiased selection:bg-brand-lightBlue selection:text-black">
-<header class="border-b border-brand-border/60"><div class="max-w-3xl mx-auto px-6 h-20 flex items-center justify-between">
-<a class="flex items-center gap-2 group" href="index.html"><span class="font-syne text-2xl font-bold tracking-tighter text-white group-hover:text-brand-lightBlue transition-colors">RA</span><span class="w-1.5 h-1.5 rounded-full bg-brand-lightBlue"></span></a>
-<a class="text-xs uppercase tracking-wider font-semibold text-gray-300 hover:text-white transition-colors" href="index.html">← Back to home</a></div></header>
-<main class="max-w-3xl mx-auto px-6 py-16 sm:py-24">
-<span class="text-[11px] uppercase tracking-widest text-brand-lightBlue font-semibold block mb-3 font-mono">Legal</span>
-<h1 class="font-syne text-4xl sm:text-6xl font-bold tracking-tight text-white mb-4">Terms of Service</h1>
-<p class="text-xs text-gray-500 font-mono pb-6 border-b border-brand-border/60">Last updated: November 1, 2026</p>
-<section class="pt-10"><h2 class="font-syne text-xl sm:text-2xl font-bold text-white mb-4">1. Agreement</h2><p class="text-sm text-gray-400 leading-relaxed font-light mb-3">By using this website or hiring Raihana (“I”, “me”, “my”) for a project, you agree to these Terms of Service. If you do not agree, please do not use the site or the services.</p></section>
-<section class="pt-10"><h2 class="font-syne text-xl sm:text-2xl font-bold text-white mb-4">2. Services</h2><p class="text-sm text-gray-400 leading-relaxed font-light mb-3">I provide web development, Framer template customization and UI design. The exact scope, deliverables and timeline of each project are agreed in writing in a proposal or quote before work begins. Work outside the agreed scope may be quoted separately.</p></section>
-<section class="pt-10"><h2 class="font-syne text-xl sm:text-2xl font-bold text-white mb-4">3. Pricing and payment</h2><p class="text-sm text-gray-400 leading-relaxed font-light mb-3">Prices shown on this website are starting points and may change with the scope of a project. Unless agreed otherwise, a deposit is required before work starts, and the remaining balance is due on the dates set out in the proposal. Deposits are non-refundable once design or development work has begun.</p></section>
-<section class="pt-10"><h2 class="font-syne text-xl sm:text-2xl font-bold text-white mb-4">4. Revisions</h2><p class="text-sm text-gray-400 leading-relaxed font-light mb-3">Each proposal includes a stated number of revision rounds. Additional revisions or major changes after approval may be charged at an agreed rate.</p></section>
-<section class="pt-10"><h2 class="font-syne text-xl sm:text-2xl font-bold text-white mb-4">5. Client responsibilities</h2><p class="text-sm text-gray-400 leading-relaxed font-light mb-3">You agree to provide text, images, logos, access and feedback in good time, and to confirm that you have the right to use any materials you supply. Delays in providing these may affect the schedule.</p></section>
-<section class="pt-10"><h2 class="font-syne text-xl sm:text-2xl font-bold text-white mb-4">6. Intellectual property</h2><p class="text-sm text-gray-400 leading-relaxed font-light mb-3">Once the final payment is received, you own the final deliverables created specifically for you. I keep ownership of my tools, code libraries, templates and pre-existing materials, and you receive a licence to use them as part of the finished work. Third-party assets, such as fonts, stock images and plugins, remain subject to their own licences.</p></section>
-<section class="pt-10"><h2 class="font-syne text-xl sm:text-2xl font-bold text-white mb-4">7. Portfolio use</h2><p class="text-sm text-gray-400 leading-relaxed font-light mb-3">Unless we agree otherwise in writing, I may show the finished project and related screenshots in my portfolio and promotional material.</p></section>
-<section class="pt-10"><h2 class="font-syne text-xl sm:text-2xl font-bold text-white mb-4">8. Confidentiality</h2><p class="text-sm text-gray-400 leading-relaxed font-light mb-3">I will treat non-public business information you share with me as confidential and will not disclose it, except where required by law.</p></section>
-<section class="pt-10"><h2 class="font-syne text-xl sm:text-2xl font-bold text-white mb-4">9. Warranties and liability</h2><p class="text-sm text-gray-400 leading-relaxed font-light mb-3">I will carry out the services with reasonable skill and care. This website and its content are provided “as is”. To the fullest extent allowed by law, I am not liable for indirect or consequential losses, or for losses beyond the amount you paid for the services in question.</p></section>
-<section class="pt-10"><h2 class="font-syne text-xl sm:text-2xl font-bold text-white mb-4">10. Ending a project</h2><p class="text-sm text-gray-400 leading-relaxed font-light mb-3">Either of us may end a project by written notice. You will pay for the work completed and any costs incurred up to that date.</p></section>
-<section class="pt-10"><h2 class="font-syne text-xl sm:text-2xl font-bold text-white mb-4">11. Changes</h2><p class="text-sm text-gray-400 leading-relaxed font-light mb-3">I may update these terms from time to time. The date at the top of this page shows when they were last changed. Terms agreed in a signed proposal take priority over these general terms.</p></section>
-<section class="pt-10"><h2 class="font-syne text-xl sm:text-2xl font-bold text-white mb-4">12. Contact</h2><p class="text-sm text-gray-400 leading-relaxed font-light mb-3">Questions about these terms? Email <a class="text-brand-lightBlue underline underline-offset-4 hover:text-white transition-colors" href="mailto:ummuraihanaumarsithik@gmail.com">ummuraihanaumarsithik@gmail.com</a>.</p></section>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="index.html">RA<i></i></a>
+<a class="back" href="index.html">← Back to home</a>
+</div></header>
+<main class="wrap">
+<span class="eyebrow">Legal</span>
+<h1>Terms of Service</h1>
+<p class="date">Last updated: November 1, 2026</p>
+<section><h2>1. Agreement</h2><p>By using this website or hiring Raihana (“I”, “me”, “my”) for a project, you agree to these Terms of Service. If you do not agree, please do not use the site or the services.</p></section>
+<section><h2>2. Services</h2><p>I provide web development, Framer template customization and UI design. The exact scope, deliverables and timeline of each project are agreed in writing in a proposal or quote before work begins. Work outside the agreed scope may be quoted separately.</p></section>
+<section><h2>3. Pricing and payment</h2><p>Prices shown on this website are starting points and may change with the scope of a project. Unless agreed otherwise, a deposit is required before work starts, and the remaining balance is due on the dates set out in the proposal. Deposits are non-refundable once design or development work has begun.</p></section>
+<section><h2>4. Revisions</h2><p>Each proposal includes a stated number of revision rounds. Additional revisions or major changes after approval may be charged at an agreed rate.</p></section>
+<section><h2>5. Client responsibilities</h2><p>You agree to provide text, images, logos, access and feedback in good time, and to confirm that you have the right to use any materials you supply. Delays in providing these may affect the schedule.</p></section>
+<section><h2>6. Intellectual property</h2><p>Once the final payment is received, you own the final deliverables created specifically for you. I keep ownership of my tools, code libraries, templates and pre-existing materials, and you receive a licence to use them as part of the finished work. Third-party assets, such as fonts, stock images and plugins, remain subject to their own licences.</p></section>
+<section><h2>7. Portfolio use</h2><p>Unless we agree otherwise in writing, I may show the finished project and related screenshots in my portfolio and promotional material.</p></section>
+<section><h2>8. Confidentiality</h2><p>I will treat non-public business information you share with me as confidential and will not disclose it, except where required by law.</p></section>
+<section><h2>9. Warranties and liability</h2><p>I will carry out the services with reasonable skill and care. This website and its content are provided “as is”. To the fullest extent allowed by law, I am not liable for indirect or consequential losses, or for losses beyond the amount you paid for the services in question.</p></section>
+<section><h2>10. Ending a project</h2><p>Either of us may end a project by written notice. You will pay for the work completed and any costs incurred up to that date.</p></section>
+<section><h2>11. Changes</h2><p>I may update these terms from time to time. The date at the top of this page shows when they were last changed. Terms agreed in a signed proposal take priority over these general terms.</p></section>
+<section><h2>12. Contact</h2><p>Questions about these terms? Email <a href="mailto:ummuraihanaumarsithik@gmail.com">ummuraihanaumarsithik@gmail.com</a>.</p></section>
 
 </main>
-<footer class="border-t border-brand-border/60"><div class="max-w-3xl mx-auto px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-gray-600 font-mono">
+<footer><div class="wrap foot">
 <span>© Raihana 2026. All rights reserved.</span>
-<span class="flex gap-5"><a class="hover:text-gray-300 transition-colors" href="privacy-policy.html">Privacy Policy</a><a class="hover:text-gray-300 transition-colors" href="terms-of-service.html">Terms of Service</a></span></div></footer>
+<nav><a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-service.html">Terms of Service</a></nav>
+</div></footer>
 </body></html>
